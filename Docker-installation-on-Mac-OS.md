@@ -54,19 +54,19 @@ Check that you have the latest release of Docker version is installed on the sys
 $ docker-v
 ```
 If the version gets displayed, then Docker has been successfully installed on your system.
-Check that Docker is pulling images and running as expected.
+Check that Docker is pulling images and running as expected by the following command 
  
-
+```
 $ docker run hello-world 
+```
 
+Get more information on a command and docker utilization to use the following command. 
  
-
-Get more information on a command 
-
- 
-
+```
 $ docker COMMAND –help 
+```
 
+For more information on the Docker for mac os can be referred from [Docker Desktop](https://docs.docker.com/docker-for-mac/install/)
 
 
  
