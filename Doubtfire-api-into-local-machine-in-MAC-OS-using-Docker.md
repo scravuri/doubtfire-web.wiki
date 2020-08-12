@@ -1,4 +1,4 @@
-# Downloading Doubfire-api into Local Machine in Mac OS using Docker 
+## Doubtfire-api into Local Machine using Docker  
 
 ## System Requirements
 
@@ -72,6 +72,7 @@ $ docker image ls
 ```
 $ docker container ls 
 ```
+Finally, you can see the Doubtfire-api image and the container running. 
  
 
 
